@@ -49,7 +49,6 @@ const verifyToken = (req, res, next) => {
         message: 'Invalid token. Authentication failed',
       });
     }
-
     console.error('Token verification error:', error);
     res.status(500).json({
       success: false,
